@@ -1,3 +1,0 @@
-User-agent: *
-
-Sitemap: https://axelitomartin_test.github.io/sitemap.xml
